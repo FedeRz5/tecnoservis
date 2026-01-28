@@ -26,6 +26,11 @@ export default function RubrosAtendidosSection() {
       iconSrc: "/images/users-group-icon.png",
       iconAlt: "Icono de grupo de personas representando servicios de mantenimiento para consorcios",
     },
+    {
+      title: "Petróleo y Minería",
+      iconSrc: "/images/storm-icon.png",
+      iconAlt: "Icono de industria petrolera y minera representando servicios para sector energético",
+    },
   ]
 
   return (
@@ -37,7 +42,7 @@ export default function RubrosAtendidosSection() {
           Rubros&nbsp;&nbsp;Atendidos
         </h2>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-x-10 gap-y-12 place-items-center">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-x-10 gap-y-12 place-items-center">
           {items.map(({ title, iconSrc, iconAlt }, i) => (
             <div
               key={i}

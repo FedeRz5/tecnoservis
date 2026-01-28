@@ -121,7 +121,7 @@ export const servicesData: ServiceDetail[] = [
         alt: "Controlador de generador SmartGen con panel de control y sistema de seguridad",
       },
       {
-        src: "/images/20221217_104700.jpg",
+        src: "/images/smartgen.jpeg",
         alt: "Display SmartGen Genset Controller mostrando estado de operación y energía",
       },
     ],
