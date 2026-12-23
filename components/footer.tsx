@@ -92,9 +92,11 @@ export default function Footer() {
 
             <div className="mt-8 flex flex-col items-center gap-6">
               <div className="bg-white p-3 rounded-2xl shadow-xl transition-all duration-300 hover:shadow-2xl hover:scale-105">
-                <img
-                  src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https%3A%2F%2Ftecnoservis.example"
-                  alt="Código QR de contacto para Tecnoservis - Escaneá para comunicarte rápidamente"
+                <Image
+                  src="/images/qr-neuquen.png"
+                  alt="QR de WhatsApp de Neuquén"
+                  width={96}
+                  height={96}
                   className="w-24 h-24 object-contain rounded-lg"
                 />
               </div>
@@ -130,6 +132,7 @@ export default function Footer() {
               <ContactRow icon={<MailIcon className="w-5 h-5" />} text="guillermod.choque@yahoo.com" />
               <ContactRow icon={<PhoneIcon className="w-5 h-5" />} text="0297-4603160" />
               <ContactRow icon={<WhatsappIcon className="w-5 h-5" />} text="+5492974603160" />
+              <ContactRow icon={<WhatsappIcon className="w-5 h-5" />} text="+5492995320835 (Neuquén)" />
             </div>
           </div>
         </div>

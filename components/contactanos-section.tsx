@@ -45,13 +45,12 @@ export default function ContactanosSection() {
                 </p>
               </div>
 
-              {/* QR placeholder (reemplazalo cuando quieras) */}
+              {/* QR de WhatsApp de Neuquén */}
               <div className="justify-self-center">
                 <div className="bg-white p-3 rounded-[16px] shadow-md transition-all duration-300 hover:shadow-xl hover:scale-105">
-                  {/* Placeholder QR SVG (podés cambiar el src por tu QR real) */}
                   <Image
-                    src="/images/qr-tecnoservis.png"
-                    alt="QR de contacto Tecnoservis"
+                    src="/images/qr-neuquen.png"
+                    alt="QR de WhatsApp de Neuquén"
                     width={200}
                     height={200}
                     className="w-[200px] h-[200px] object-contain"
@@ -76,15 +75,21 @@ export default function ContactanosSection() {
               isVisible={isVisible}
             />
             <ContactRow
-              icon={<MailIcon className="w-6 h-6 text-amber-500" />}
-              text="Tecnoservis_gch@yahoo.com.ar"
+              icon={<WhatsappIcon className="w-6 h-6 text-amber-500" />}
+              text="+5492995320835 (Neuquén)"
               index={2}
               isVisible={isVisible}
             />
             <ContactRow
               icon={<MailIcon className="w-6 h-6 text-amber-500" />}
-              text="guillermod.choque@yahoo.com"
+              text="Tecnoservis_gch@yahoo.com.ar"
               index={3}
+              isVisible={isVisible}
+            />
+            <ContactRow
+              icon={<MailIcon className="w-6 h-6 text-amber-500" />}
+              text="guillermod.choque@yahoo.com"
+              index={4}
               isVisible={isVisible}
             />
           </div>
