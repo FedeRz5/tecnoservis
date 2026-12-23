@@ -45,12 +45,12 @@ export default function ContactanosSection() {
                 </p>
               </div>
 
-              {/* QR de WhatsApp de Neuquén */}
+              {/* QR de WhatsApp de Comodoro Rivadavia */}
               <div className="justify-self-center">
                 <div className="bg-white p-3 rounded-[16px] shadow-md transition-all duration-300 hover:shadow-xl hover:scale-105">
                   <Image
-                    src="/images/qr-neuquen.png"
-                    alt="QR de WhatsApp de Neuquén"
+                    src="/images/qr-tecnoservis.png"
+                    alt="QR de WhatsApp de Comodoro Rivadavia"
                     width={200}
                     height={200}
                     className="w-[200px] h-[200px] object-contain"

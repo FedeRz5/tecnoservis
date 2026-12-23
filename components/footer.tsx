@@ -93,8 +93,8 @@ export default function Footer() {
             <div className="mt-8 flex flex-col items-center gap-6">
               <div className="bg-white p-3 rounded-2xl shadow-xl transition-all duration-300 hover:shadow-2xl hover:scale-105">
                 <Image
-                  src="/images/qr-neuquen.png"
-                  alt="QR de WhatsApp de Neuquén"
+                  src="/images/qr-tecnoservis.png"
+                  alt="QR de WhatsApp de Comodoro Rivadavia"
                   width={96}
                   height={96}
                   className="w-24 h-24 object-contain rounded-lg"
